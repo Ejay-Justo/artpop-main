@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/ArtpopCheckOut.css">
+    <title>Artpop | Checkout</title>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="ArtpopHomepage.html">
+                <img src="../images/images-checkout-20261127T013550Z-1-001/images-checkout/Artpop-logo (2).png" alt="Artpop Logo">
+            </a>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="ArtpopHomepage.html">Home</a></li>
+            <li><a href="ArtPopAboutUs.html">About us</a></li>
+            <li><a href="ArtPop_Gallery.html">Gallery</a></li>
+            <li><a href="ArtpopMarket-place.html">Market Place</a></li>
+        </ul>
+
+        <div class="nav-right">
+            <a href="Artpopcart.html" class="cart" aria-label="View cart">
+                <img src="../images/images-checkout-20261127T013550Z-1-001/images-checkout/artpop-cart.png" alt="Cart">
+            </a>
+
+         <a href="login.html" class="character">
+                <img src="../images/images-checkout-20261127T013550Z-1-001/images-checkout/dashboard.png" alt="Character">
+            </a>
+
+        
+        </div>
+
+
+
+    </nav>
+
+    <header class="header">
+        <div class="breadcrumb">
+            Marketplace &nbsp; / &nbsp; Your cart &nbsp; / &nbsp; Checkout
+        </div>
+
+        <div class="header-content">
+            <div>
+                <h1>Make room for art.</h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="checkout-container">
+
+        <form class="checkout-form" id="checkout-form">
+
+            <div class="section">
+                <div class="section-heading">
+                    <span class="number">1</span>
+                    <h2>Contact</h2>
+                </div>
+
+                <div class="account">
+                    Already have an account?
+                    <a href="login.html">Sign in</a>
+                </div>
+
+                <label>Email address</label>
+                <input type="email" name="email" placeholder="email" required>
+
+            </div>
+
+            <div class="section">
+                <div class="section-heading">
+                    <span class="number">2</span>
+                    <h2>Shipping address</h2>
+                </div>
+
+                <div class="two-columns">
+                    <div>
+                        <label>First name</label>
+                        <input type="text" name="firstName" placeholder="Enter First Name " required>
+                    </div>
+
+                    <div>
+                        <label>Last name</label>
+                        <input type="text" name="lastName" placeholder=" Enter Last Name " required>
+                    </div>
+                </div>
+
+                <label>Street address</label>
+                <input type="text" name="streetAddress" placeholder="Enter Address " required>
+
+                <label>Apartment, suite, etc. (optional)</label>
+                <input type="text" name="apartment" placeholder="Enter Apartment">
+
+                <div class="three-columns">
+                    <div>
+                        <label>City</label>
+                        <input type="text" name="city" placeholder="Enter City" required>
+                    </div>
+
+                
+
+                    <div>
+                        <label>ZIP code</label>
+                        <input type="text" name="postalCode" placeholder="Enter ZIP code" required>
+                    </div>
+                </div>
+
+                <div class="two-columns">
+                    <div>
+                        <label>Region</label>
+                        <select name="region" required>
+                            <option>National Capital Region (NCR)</option> 
+                            <option>Cordillera Administrative Region (CAR)</option>
+                            <option>Region I - Ilocos Region</option>
+                            <option>Region II - Cagayan Valley</option>
+                            <option>Region III - Central Luzon</option>
+                            <option>Region IV-A - CALABARZON</option>
+                            <option>MIMAROPA Region</option>
+                            <option>Region V - Bicol Region</option> 
+                            <option>Region VI - Western Visayas</option>
+                            <option>Negros Island Region (NIR)</option>
+                            <option>Region VII - Central Visayas</option>
+                            <option>Region VIII - Eastern Visayas</option> 
+                            <option>Region IX - Zamboanga Peninsula</option>
+                            <option>Region X - Northern Mindanao</option>
+                            <option>Region XI - Davao Region</option>
+                            <option>Region XII - SOCCSKSARGEN</option>
+                            <option>Region XIII - Caraga</option>
+                            <option>Bangsamoro Autonomous Region in Muslim Mindanao</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label>Phone number</label>
+                        <input type="tel" name="phone" placeholder="Enter Phone Number" required>
+                    </div>
+                </div>
+
+                <div class="shipping-box">
+                    <div class="shipping-text">
+                        <strong>Insured art delivery</strong>
+                    </div>
+
+                    <span class="shipping-price">₱1,592.75</span>
+                </div>
+            </div>
+
+            <div class="section payment">
+    <div class="section-heading">
+        <span class="number">3</span>
+        <h2>Payment</h2>
+    </div>
+
+    <div class="cod-box">
+        <div class="cod-header">
+
+            <div>
+                <h3>Cash on Delivery</h3>
+            </div>
+        </div>
+
+        <div class="cod-details">
+            <p>
+                <strong>Payment method:</strong> Cash
+            </p>
+
+            <p>
+                <strong>When to pay:</strong> Upon delivery
+            </p>
+
+        </div>
+    </div>
+
+    
+</div>
+
+        </form>
+
+        
+<aside class="summary">
+
+    <div class="summary-header">
+        <h2>Order summary</h2>
+        <span id="summary-count">0 items</span>
+    </div>
+
+    <div id="empty-cart-message" style="display: none;">
+        <h3>Your cart is empty.</h3>
+        <p>You haven't added any artwork yet.</p>
+        <a href="ArtpopMarket-place.html">Continue shopping</a>
+    </div>
+
+    <div id="cart-items"></div>
+
+    <a href="ArtpopMarket-place.html" class="edit-cart">
+        Add more artwork
+    </a>
+
+    <div class="discount">
+        <input
+            type="text"
+            id="coupon-input"
+            placeholder="Gift card or discount code"
+        >
+
+        <button type="button" id="apply-coupon">
+            Apply
+        </button>
+    </div>
+
+    <p id="coupon-message"></p>
+
+    <div class="price-list">
+        <div>
+            <span>Subtotal</span>
+            <span id="checkout-subtotal">₱0.00</span>
+        </div>
+
+        <div>
+            <span>Discount</span>
+            <span id="checkout-discount">₱0.00</span>
+        </div>
+
+        <div>
+            <span>Insured shipping</span>
+            <span id="checkout-shipping">₱0.00</span>
+        </div>
+
+        <div>
+            <span>Estimated tax</span>
+            <span id="checkout-tax">₱0.00</span>
+        </div>
+    </div>
+
+    <div class="total">
+        <span>Total</span>
+
+        <div>
+            <small>PHP</small>
+            <strong id="checkout-total">₱0.00</strong>
+        </div>
+    </div>
+
+    <button class="place-order" type="submit" form="checkout-form">
+        <span id="order-button-price">Place order · ₱0.00</span>
+    </button>
+    <p id="order-message" aria-live="polite"></p>
+
+    <p class="terms">
+        By placing your order, you agree to our Terms of Service
+        and Privacy Policy. All payments are encrypted.
+    </p>
+
+</aside>
+
+
+    </main>
+
+    <p class="help">
+        <a href="#">Contact our art advisors</a>
+    </p>
+
+    <footer>
+        <p>© 2026 Artpop. Art for the way you live.</p>
+
+        <div class="footer-links">
+            <a href="#">Privacy policy</a>
+            <a href="#">Terms of service</a>
+            <a href="#">Contact us</a>
+        </div>
+    </footer>
+
+    <script src="../js/ArtpopCheckout.js"></script>
+
+</body>
+</html>

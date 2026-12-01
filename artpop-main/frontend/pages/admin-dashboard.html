@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artpop | Admin dashboard</title>
+  <link rel="stylesheet" href="../css/ArtpopAdmin.css">
+</head>
+<body>
+  <header class="admin-topbar">
+    <a class="admin-brand" href="ArtpopHomepage.html" aria-label="Artpop home">
+      <img src="../images/Images Homepage-20261127T013548Z-1-001/Images Homepage/Artpop-logo (2).png" alt="Artpop">
+    </a>
+    <div class="topbar-actions">
+      <span id="admin-name" class="admin-name">Administrator</span>
+      <button id="logout-button" class="logout-button" type="button">Sign out</button>
+    </div>
+  </header>
+
+  <main class="admin-shell" id="admin-content" hidden>
+    <section class="welcome-row">
+      <div>
+        <h1>Good to see you, <span id="welcome-name">Admin</span>.</h1>
+      </div>
+      <a class="store-link" href="ArtpopHomepage.html">View storefront <span aria-hidden="true">↗</span></a>
+    </section>
+
+    <p id="dashboard-message" class="dashboard-message" role="status" aria-live="polite"></p>
+
+    <section class="stat-grid" aria-label="Store overview">
+      <article class="stat-card">
+        <span class="stat-label">Total orders</span>
+        <strong id="stat-orders">—</strong>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">Awaiting attention</span>
+        <strong id="stat-pending">—</strong>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">Artwork listed</span>
+        <strong id="stat-artworks">—</strong>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">Community</span>
+        <strong id="stat-users">—</strong>
+      </article>
+      <article class="stat-card stat-card-highlight">
+        <span class="stat-label">Order value</span>
+        <strong id="stat-revenue">—</strong>
+      </article>
+      <article class="stat-card">
+        <span class="stat-label">New inquiries</span>
+        <strong id="stat-inquiries">—</strong>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="panel-heading">
+        <div>
+          <h2>Recent orders</h2>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Order</th>
+              <th>Customer</th>
+              <th>Date</th>
+              <th>Items</th>
+              <th>Total</th>
+              <th>Status</th>
+              <th><span class="visually-hidden">Save</span></th>
+            </tr>
+          </thead>
+          <tbody id="orders-body"></tbody>
+        </table>
+      </div>
+      <p class="empty-state" id="orders-empty" hidden>No orders yet. New orders will appear here.</p>
+    </section>
+
+    <section class="panel">
+      <div class="panel-heading">
+        <div>
+          <h2>Recent inquiries</h2>
+        </div>
+      </div>
+      <div class="inquiry-list" id="inquiries-list"></div>
+      <p class="empty-state" id="inquiries-empty" hidden>No inquiries yet. Messages from the artist profile will appear here.</p>
+    </section>
+  </main>
+
+  <main class="loading-state" id="loading-state" aria-live="polite">
+    <span class="loading-mark" aria-hidden="true"></span>
+    <p>Opening your studio…</p>
+  </main>
+
+  <script src="../js/ArtpopAdmin.js"></script>
+</body>
+</html>

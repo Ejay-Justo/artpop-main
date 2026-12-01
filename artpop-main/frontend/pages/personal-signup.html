@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARTPOP | Personal Sign Up</title>
+  <link rel="stylesheet" href="../css/ArtPop_Registration.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">
+      <a href="ArtpopHomepage.html">
+        <img src="../images/Images Homepage-20261127T013548Z-1-001/Images Homepage/Artpop-logo (2).png" alt="Logo">
+      </a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="ArtPopAboutUs.html">About us</a></li>
+      <li><a href="ArtPop_Gallery.html">Gallery</a></li>
+      <li><a href="ArtpopMarket-place.html">MarketPlace</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="Artpopcart.html" class="cart" id="cart-link" aria-label="View cart">
+        <img src="../images/Images Homepage-20261127T013548Z-1-001/Images Homepage/artpop-cart.png" alt="Cart">
+      </a>
+      <a href="login.html" class="character">
+        <img src="../images/images-profile-20261127T013558Z-1-001/images-profile/dashboard.png" alt="Character">
+      </a>
+    </div>
+  </nav>
+
+  <main class="split-layout signup-layout">
+    <section class="light-panel signup-light">
+      <form class="signup-form" id="personalForm">
+        <a class="back-link" href="register.html">← Account type</a>
+        <h1>Personal sign up</h1>
+
+        <label class="field-label">User ID
+          <input type="text" name="userId" placeholder="Enter your user ID" required>
+        </label>
+        <div class="two-fields">
+          <label class="field-label">First name
+            <input type="text" name="firstName" placeholder="Enter your first name" required>
+          </label>
+          <label class="field-label">Last name
+            <input type="text" name="lastName" placeholder="Enter your last name" required>
+          </label>
+        </div>
+        <label class="field-label">Email
+          <input type="email" name="email" placeholder="Enter your email address" required>
+        </label>
+        <label class="field-label">Password
+          <input type="password" name="password" placeholder="Create a password" minlength="6" required>
+        </label>
+        <button class="button button-dark full-width" type="submit">Register</button>
+        <p class="form-message" aria-live="polite"></p>
+        <p class="switch-copy">Already have an account? <a href="login.html">Login</a></p>
+      </form>
+    </section>
+
+    <section class="dark-panel signup-dark">
+      <div class="panel-content">
+        <h2>Find Art That Speaks<br>To You.</h2>
+      </div>
+    </section>
+  </main>
+  <script src="../js/ArtPop_Registration.js"></script>
+</body>
+</html>

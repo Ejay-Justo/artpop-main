@@ -1,0 +1,4 @@
+frontend/uploads/*
+!frontend/uploads/.gitkeep
+!frontend/uploads/.htaccess
+backend/config/database.local.php
